@@ -111,3 +111,26 @@ insertOne() is used to insert a single document, while insertMany() is used to i
 The older insert() method can also perform document insertion in legacy MongoDB shell contexts.
 
 MongoDB can automatically create a database and collection when a document is inserted into a previously non-existing database and collection.
+
+// REST API :-
+Q1. What is a REST API? Explain its main principles.
+
+REST stands for Representational State Transfer. It is an architectural style used to design web APIs.
+REST APIs allow clients and servers to communicate using HTTP methods and resource-based URLs.
+Its important principles include client-server separation, stateless communication, cacheability, a uniform interface, and layered architecture.
+For example, a payment API can expose endpoints to create, retrieve, and update payment resources using HTTP methods.
+
+Q2. Explain HTTP methods: GET, POST, PUT, PATCH and DELETE.
+
+GET is used to retrieve resources, POST is generally used to create resources, PUT replaces a resource, PATCH partially updates a resource, and DELETE removes a resource.
+GET is a safe and idempotent method. PUT and DELETE are also idempotent, whereas POST is generally non-idempotent by default.
+The appropriate HTTP method should be selected based on the operation being performed on the resource.
+
+Q3. Explain important HTTP status codes used in REST APIs.
+
+HTTP status codes indicate the result of an API request.
+The 2xx category represents successful requests, such as 200 OK and 201 Created.
+The 4xx category represents client errors, such as 400 Bad Request, 401 Unauthorized, 403 Forbidden, 404 Not Found, and 409 Conflict.
+The 5xx category represents server errors, such as 500 Internal Server Error and 503 Service Unavailable.
+Choosing the correct status code helps API clients understand the outcome of their requests.
+
