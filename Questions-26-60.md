@@ -105,3 +105,24 @@ The 4xx category represents client errors, such as 400 Bad Request, 401 Unauthor
 The 5xx category represents server errors, such as 500 Internal Server Error and 503 Service Unavailable.
 Choosing the correct status code helps API clients understand the outcome of their requests.
 
+Q4. Explain the structure of an HTTP Request and Response.
+
+An HTTP request generally consists of a method, URL, headers, and an optional body.
+The method defines the operation, the URL identifies the resource, headers provide metadata, and the body carries data sent by the client.
+An HTTP response contains a status code, headers, and an optional response body.
+For example, when creating a payment, the client sends a POST request with JSON data, and the server may return 201 Created with the payment details.
+
+Q5. What is Pagination in REST APIs? Why is it important?
+
+Pagination is a technique used to divide large datasets into smaller pages instead of returning all records in a single API response.
+For example, an API can accept page and size parameters to retrieve a specific subset of records.
+Pagination improves response efficiency, reduces unnecessary data transfer, and helps manage database and server load.
+In Spring Boot, we can implement pagination using Pageable and PageRequest from Spring Data JPA.
+
+Q6. What is Filtering and Sorting in REST APIs?
+
+Filtering and sorting are common REST API features used to retrieve relevant data efficiently.
+Filtering selects records based on conditions such as city, category, or maximum cost.
+Sorting arranges the filtered records based on fields such as rating, price, or creation date.
+For example, a restaurant API can filter restaurants by city and maximum cost, then sort them by average rating in descending order and cost in ascending order to handle ties.
+
