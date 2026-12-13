@@ -126,3 +126,16 @@ Filtering selects records based on conditions such as city, category, or maximum
 Sorting arranges the filtered records based on fields such as rating, price, or creation date.
 For example, a restaurant API can filter restaurants by city and maximum cost, then sort them by average rating in descending order and cost in ascending order to handle ties.
 
+Q7. How can a Java application consume an external REST API?
+
+A Java application can consume external REST APIs using HTTP clients such as Java 11 HttpClient, Spring RestClient, WebClient, or RestTemplate.
+We create an HTTP request with the required URL, method, and headers, send it to the external service, and process the HTTP response.
+The response usually contains a status code, headers, and a body, which can be converted into Java objects using JSON libraries such as Jackson.
+
+Q8. Explain Controller-Service-Repository architecture in Spring Boot.
+
+The Controller-Service-Repository architecture separates an application's responsibilities into different layers.
+The Controller handles incoming HTTP requests and sends responses.
+The Service layer contains business logic and coordinates application operations.
+The Repository layer handles database interactions, commonly using Spring Data JPA.
+This separation improves maintainability, testability, code organization, and separation of concerns.
