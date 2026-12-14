@@ -139,3 +139,26 @@ The Controller handles incoming HTTP requests and sends responses.
 The Service layer contains business logic and coordinates application operations.
 The Repository layer handles database interactions, commonly using Spring Data JPA.
 This separation improves maintainability, testability, code organization, and separation of concerns.
+
+//////////// DSA Theory ////////////
+
+Q1. What is Time Complexity and Space Complexity?
+
+Time complexity describes how an algorithm's execution time grows with input size, while space complexity describes how its memory requirements grow.
+We commonly express both using Big-O notation, which represents the upper bound of an algorithm's growth rate.
+For example, linear search has O(n) time complexity, while binary search has O(log n) time complexity.
+
+Q2. What are Arrays and Strings in Java?
+
+An array is a linear data structure that stores elements of the same type and provides constant-time access using an index.
+A Java String is an immutable sequence of characters. Any modification creates a new String object.
+For repeated string modifications, StringBuilder is preferred because it is mutable and avoids creating multiple intermediate String objects.
+
+Q3. What is HashMap in Java?
+
+HashMap is a data structure in Java that stores data in key-value pairs.
+It uses hashing to determine the bucket where an entry should be stored. It provides average O(1) time complexity for insertion, retrieval, and deletion.
+HashMap allows one null key, multiple null values, and does not guarantee insertion order. It uses hashCode() and equals() to manage keys and handle collisions.
+
+
+
