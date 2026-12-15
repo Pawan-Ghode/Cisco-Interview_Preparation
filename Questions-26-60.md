@@ -160,5 +160,24 @@ HashMap is a data structure in Java that stores data in key-value pairs.
 It uses hashing to determine the bucket where an entry should be stored. It provides average O(1) time complexity for insertion, retrieval, and deletion.
 HashMap allows one null key, multiple null values, and does not guarantee insertion order. It uses hashCode() and equals() to manage keys and handle collisions.
 
+Q4. What are Sorting Algorithms?
 
+Sorting algorithms arrange elements in a specific order, usually ascending or descending.
+Common sorting algorithms include Bubble Sort, Selection Sort, Insertion Sort, Merge Sort, and Quick Sort.
+Merge Sort guarantees O(n log n) time complexity, while Quick Sort provides O(n log n) average-case performance but can take O(n²) in the worst case.
+In Java, Arrays.sort() and Collections.sort() are commonly used for sorting.
+
+Q5. What is Binary Search?
+
+Binary Search is an efficient searching algorithm that works on sorted data.
+It compares the target element with the middle element and eliminates half of the remaining search space in each iteration.
+Its time complexity is O(log n), and its iterative implementation uses O(1) auxiliary space.
+The main requirement is that the input data must be sorted.
+
+Q6. What is Two Pointer Technique?
+
+The Two Pointer technique uses two indices to traverse an array or string efficiently.
+The pointers can move toward each other or in the same direction depending on the problem.
+It is commonly used in sorted array problems, pair-sum problems, palindrome checking, and removing duplicates.
+It can often reduce a brute-force O(n²) solution to O(n) time.
 
