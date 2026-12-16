@@ -181,3 +181,26 @@ The pointers can move toward each other or in the same direction depending on th
 It is commonly used in sorted array problems, pair-sum problems, palindrome checking, and removing duplicates.
 It can often reduce a brute-force O(n²) solution to O(n) time.
 
+Q7. What is Recursion?
+
+Recursion is a programming technique in which a function calls itself to solve a problem by breaking it into smaller subproblems.
+Every recursive solution must have a base case to terminate the recursive calls.
+For example, factorial can be calculated recursively by multiplying n with factorial(n-1).
+Recursion is commonly used in tree traversal, divide-and-conquer algorithms, and backtracking problems.
+
+Q8. What are Stack and Queue?
+
+Stack and Queue are linear data structures.
+Stack follows LIFO (Last In, First Out), where the last inserted element is removed first.
+Queue follows FIFO (First In, First Out), where the first inserted element is removed first.
+Stacks are commonly used in recursion and expression evaluation, while queues are used in scheduling and Breadth-First Search.
+
+Q9. What is a Tree Data Structure?
+
+A Tree is a non-linear hierarchical data structure consisting of nodes connected through parent-child relationships.
+The topmost node is called the root, and nodes without children are called leaf nodes.
+A Binary Tree allows each node to have at most two children.
+A Binary Search Tree maintains an ordering property where smaller values are stored in the left subtree and larger values in the right subtree.
+Common tree traversals include Preorder, Inorder, Postorder, and Level Order Traversal.
+
+
