@@ -38,3 +38,24 @@ Java defines six thread states: NEW, RUNNABLE, BLOCKED, WAITING, TIMED_WAITING, 
 A thread starts in the NEW state. After calling start(), it enters RUNNABLE.
 During execution, it may enter other states depending on synchronization and waiting operations.
 Once its run() method completes, the thread enters the TERMINATED state. A terminated thread cannot be restarted.
+
+Q7. How does Memory Management work in Java?
+
+Java memory management is primarily handled by the JVM.
+Objects are generally allocated in the Heap, while each thread maintains its own Stack for method calls, local variables, and execution-related data.
+The Garbage Collector automatically identifies objects that are no longer reachable and reclaims their memory.
+This reduces the need for manual memory deallocation.
+
+Q8. What is the difference between Stack and Heap Memory in Java?
+
+Stack and Heap are two important memory areas in Java.
+Each thread has its own Stack, which stores method frames, local variables, and execution-related information.
+The Heap is shared among threads and generally stores objects and arrays.
+Stack memory is automatically managed as method calls begin and complete, while Heap memory is managed by the Garbage Collector.
+
+Q9. What is Garbage Collection in Java?
+
+Garbage Collection is an automatic memory management mechanism provided by the JVM.
+It identifies objects that are no longer reachable by the application and reclaims their memory.
+Common garbage collectors include Serial GC, Parallel GC, G1 GC, and ZGC.
+Garbage Collection reduces manual memory management, but it does not guarantee that memory leaks cannot occur.
