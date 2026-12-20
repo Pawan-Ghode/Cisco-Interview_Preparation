@@ -59,3 +59,24 @@ Garbage Collection is an automatic memory management mechanism provided by the J
 It identifies objects that are no longer reachable by the application and reclaims their memory.
 Common garbage collectors include Serial GC, Parallel GC, G1 GC, and ZGC.
 Garbage Collection reduces manual memory management, but it does not guarantee that memory leaks cannot occur.
+
+Q10. What is the difference between JVM, JRE, and JDK?
+
+JVM stands for Java Virtual Machine. It executes Java bytecode and manages runtime operations such as memory management and garbage collection.
+JRE stands for Java Runtime Environment. It provides the components required to run Java applications, including the JVM and runtime libraries.
+JDK stands for Java Development Kit. It provides development tools such as the Java compiler, debugger, and runtime components.
+In simple terms, JDK is used to develop Java applications, while the runtime environment is used to execute them.
+
+Q11. What is Class Loading in Java?
+
+Class Loading is the process through which the JVM loads class bytecode into memory when required.
+It involves three major phases: Loading, Linking, and Initialization.
+The JVM uses different class loaders, such as Bootstrap, Platform, and Application ClassLoaders, to load classes.
+During initialization, static variables and static initialization blocks are executed according to Java's initialization rules.
+
+Q12. What is JIT Compiler in Java?
+
+JIT stands for Just-In-Time Compiler.
+It is a component of the JVM that compiles frequently executed bytecode into native machine code at runtime.
+The JVM initially interprets bytecode and uses runtime profiling to identify frequently executed code.
+JIT compilation improves application performance by applying runtime optimizations to frequently executed methods and code paths.
