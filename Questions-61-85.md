@@ -80,3 +80,26 @@ JIT stands for Just-In-Time Compiler.
 It is a component of the JVM that compiles frequently executed bytecode into native machine code at runtime.
 The JVM initially interprets bytecode and uses runtime profiling to identify frequently executed code.
 JIT compilation improves application performance by applying runtime optimizations to frequently executed methods and code paths.
+
+Q13. What are the four pillars of OOP?
+
+The four pillars of Object-Oriented Programming are Encapsulation, Abstraction, Inheritance, and Polymorphism.
+Encapsulation combines data and methods while controlling access to internal state.
+Abstraction hides implementation details and exposes essential functionality.
+Inheritance enables code reuse through parent-child relationships.
+Polymorphism allows the same interface or method call to represent different implementations.
+Together, these principles help build modular, reusable, and maintainable software.
+
+Q14. What is the difference between Abstraction and Encapsulation?
+
+Abstraction and Encapsulation are two different OOP principles.
+Abstraction hides implementation details and exposes only essential functionality to the user.
+Encapsulation combines data and methods into a single unit and restricts direct access to internal data.
+For example, an interface provides abstraction, while private fields with controlled public methods demonstrate encapsulation.
+
+Q15. What is the difference between Inheritance and Composition?
+
+Inheritance represents an IS-A relationship, where a child class extends the behavior of a parent class.
+Composition represents a HAS-A relationship, where a class contains and uses objects of other classes.
+Inheritance promotes code reuse through class hierarchies, while composition provides flexibility by combining independent components.
+In many designs, composition is preferred because it reduces tight coupling and makes components easier to replace or modify.
