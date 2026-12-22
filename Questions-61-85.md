@@ -103,3 +103,23 @@ Inheritance represents an IS-A relationship, where a child class extends the beh
 Composition represents a HAS-A relationship, where a class contains and uses objects of other classes.
 Inheritance promotes code reuse through class hierarchies, while composition provides flexibility by combining independent components.
 In many designs, composition is preferred because it reduces tight coupling and makes components easier to replace or modify.
+
+Q16. What is the difference between Method Overloading and Method Overriding?
+
+Method Overloading occurs when multiple methods have the same name but different parameter lists within a class or inheritance hierarchy. It is an example of compile-time polymorphism.
+Method Overriding occurs when a child class provides its own implementation of an inherited instance method with a compatible signature.
+Overloading is resolved at compile time, whereas overriding uses runtime method dispatch.
+
+Q17. What is the difference between Compile-time and Runtime Polymorphism?
+
+Polymorphism allows the same method name or interface to represent different behaviors.
+Compile-time polymorphism is achieved through method overloading, where the compiler determines the applicable method based on the method arguments.
+Runtime polymorphism is achieved through method overriding, where the JVM determines the actual implementation based on the object's runtime type.
+Runtime polymorphism supports flexible and extensible object-oriented design.
+
+Q18. What is the difference between an Interface and an Abstract Class in Java?
+
+An abstract class is a partially implemented class that can contain abstract methods, concrete methods, instance variables, and constructors.
+An interface defines a contract that implementing classes must follow. It can also contain default, static, and private methods.
+A class can extend only one class but can implement multiple interfaces.
+I would use an abstract class when related classes need shared state or common implementation, and an interface when I want to define a common capability or contract across different classes.
