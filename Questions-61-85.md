@@ -123,3 +123,27 @@ An abstract class is a partially implemented class that can contain abstract met
 An interface defines a contract that implementing classes must follow. It can also contain default, static, and private methods.
 A class can extend only one class but can implement multiple interfaces.
 I would use an abstract class when related classes need shared state or common implementation, and an interface when I want to define a common capability or contract across different classes.
+
+Q19. What is Exception Handling in Java?
+
+Exception handling in Java is a mechanism used to handle runtime errors and maintain the normal flow of an application.
+Java provides keywords such as try, catch, finally, throw, and throws.
+The try block contains risky code, catch handles exceptions, and finally is generally used for cleanup operations.
+It helps build reliable applications by preventing unexpected failures from propagating unnecessarily.
+
+Q20. What is the difference between Checked and Unchecked Exceptions?
+
+Checked exceptions are checked by the compiler, so a method must either handle them using try-catch or declare them using throws.
+Examples include IOException and SQLException.
+Unchecked exceptions occur at runtime and do not require mandatory handling or declaration.
+Examples include NullPointerException and ArithmeticException.
+The main difference is whether the compiler enforces exception handling.
+
+Q21. Difference between throw, throws, and finally?
+
+The throw keyword is used to explicitly throw an exception from a method or block of code.
+The throws keyword is used in a method declaration to specify exceptions that the method may propagate to its caller.
+The finally block is used to execute cleanup code, regardless of whether an exception occurs or not, under normal execution conditions.
+In short, throw generates an exception, throws declares it, and finally handles cleanup.
+
+
