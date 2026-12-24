@@ -146,4 +146,21 @@ The throws keyword is used in a method declaration to specify exceptions that th
 The finally block is used to execute cleanup code, regardless of whether an exception occurs or not, under normal execution conditions.
 In short, throw generates an exception, throws declares it, and finally handles cleanup.
 
+Q22. What is the Java Collections Framework?
+
+The Java Collections Framework is a unified architecture that provides interfaces, classes, and utility methods to store and manipulate groups of objects.
+It includes interfaces such as List, Set, and Queue, along with implementations such as ArrayList, LinkedList, and HashSet.
+It improves code reusability and provides efficient data management using different underlying data structures.
+
+Q23. Difference between List, Set and Map?
+
+List stores ordered elements and allows duplicates. Set stores unique elements and generally does not allow duplicates. Map stores data in key-value pairs where keys must be unique.
+The choice depends on whether the application requires positional ordering, uniqueness, or key-based lookup.
+
+Q24. Difference between ArrayList and LinkedList?
+
+ArrayList uses a dynamic array internally, whereas LinkedList uses a doubly linked list.
+ArrayList provides constant-time random access but may require shifting elements during insertion or deletion.
+LinkedList provides constant-time insertion and deletion at known nodes, but accessing an element by index takes linear time.
+ArrayList is generally preferred for read-heavy operations, while LinkedList can be useful for frequent operations at the ends.
 
