@@ -164,3 +164,21 @@ ArrayList provides constant-time random access but may require shifting elements
 LinkedList provides constant-time insertion and deletion at known nodes, but accessing an element by index takes linear time.
 ArrayList is generally preferred for read-heavy operations, while LinkedList can be useful for frequent operations at the ends.
 
+Q25. How does HashMap work internally in Java?  
+
+HashMap internally uses an array of buckets to store key-value pairs. When a key is inserted, its hash code is calculated and used to determine the bucket index.
+If multiple keys map to the same bucket, collisions are handled using linked nodes or balanced trees.
+HashMap provides average constant-time insertion and retrieval and automatically resizes when the load threshold is exceeded.
+
+Q26. Difference between HashMap and ConcurrentHashMap?  
+
+HashMap is not thread-safe and should not be used for concurrent modifications without external synchronization.
+ConcurrentHashMap is designed for concurrent access and uses fine-grained synchronization and atomic operations to improve performance.
+It allows multiple threads to access the map safely without locking the entire collection for every operation.
+
+Q27. Difference between Comparable and Comparator?  
+
+Comparable is used to define the natural ordering of objects by implementing the compareTo method inside the class.
+Comparator is used to define external and customizable sorting logic using the compare method.
+Comparable is suitable for a default ordering, while Comparator is preferred when multiple sorting criteria are required.
+
