@@ -182,3 +182,24 @@ Comparable is used to define the natural ordering of objects by implementing the
 Comparator is used to define external and customizable sorting logic using the compare method.
 Comparable is suitable for a default ordering, while Comparator is preferred when multiple sorting criteria are required.
 
+Q28. What is String Pool in Java?
+
+The String Pool is a special area inside the Java heap that stores reusable String objects.
+When we create a String using a literal, Java checks whether an equivalent String already exists in the pool. If it exists, the existing reference is reused.
+This improves memory efficiency. Using the new keyword creates a separate String object.
+
+Q29. Difference between String, StringBuilder and StringBuffer?
+
+String is immutable, meaning its value cannot be changed after creation.
+StringBuilder is mutable and provides efficient String modifications without synchronization.
+StringBuffer is also mutable but provides synchronized methods for thread-safe individual operations.
+For frequent String modifications in a single-threaded environment, StringBuilder is generally preferred.
+
+Q30. Difference between == and equals() in Java?
+
+The double equals operator compares primitive values or object references.
+The equals method is used to compare logical equality between objects when it is properly overridden.
+For example, two different String objects can contain the same value. In that case, the double equals operator returns false, while equals returns true.
+
+
+
